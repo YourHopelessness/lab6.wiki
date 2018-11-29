@@ -9,3 +9,8 @@ static long Multiple(int first, int second)
     return mult;
 }
 ```
+```ruby
+  def foo
+    puts 'bar'
+  end
+```
