@@ -1,6 +1,6 @@
 ## Данная функция принимает 2 числа типа int. Возвращает число типа long.
 <p>Умножение происходит итеративным методом. То есть первое число складывается n раз, где n это второе число</p>
-```ruby
+``ruby
 static long Multiple(int first, int second)
 {
     long mult = first;
@@ -8,9 +8,4 @@ static long Multiple(int first, int second)
     mult += first;
     return mult;
 }
-```
-```ruby
-  def foo
-    puts 'bar'
-  end
-```
+``
